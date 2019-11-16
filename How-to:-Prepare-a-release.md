@@ -16,3 +16,4 @@
 - Create a release `Version MAJOR.MINOR.PATCH(-SUFFIX)` in the official repo:
   - Tag the version with `vMAJOR.MINOR.PATCH(-SUFFIX)` on current release branch.
   - Attach the signed artifacts.
+- Upload the signed NuGet package to https://www.nuget.org.
